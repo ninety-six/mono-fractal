@@ -1,3 +1,5 @@
+**Written in 2020. No longer maintained. Kept for reference.**
+
 # Mono
 
 A Fractal subtheme, built upon the default Mandelbrot theme.
